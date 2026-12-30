@@ -16,5 +16,8 @@
     "automations"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.gravitynotes.app/privacy-policy#ai-apps"
+  "privacyPolicyUrl": "https://www.gravitynotes.app/privacy-policy#ai-apps",
+  "repository": "https://github.com/tristanmanchester/gravity-claude",
+  "documentationUrl": "https://www.gravitynotes.app/connect-ai-apps#claude",
+  "termsOfServiceUrl": "https://www.gravitynotes.app/terms-and-conditions"
 }
