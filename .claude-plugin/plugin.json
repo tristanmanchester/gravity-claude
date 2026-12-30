@@ -1,0 +1,20 @@
+{
+  "name": "gravity-notes",
+  "displayName": "Gravity Notes",
+  "version": "1.0.0",
+  "description": "Save ideas, find notes and pictures, and turn tags into phone alerts, webhooks or handoffs between assistants.",
+  "author": {
+    "name": "Tristan Manchester",
+    "url": "https://www.gravitynotes.app"
+  },
+  "homepage": "https://www.gravitynotes.app/connect-ai-apps#claude",
+  "license": "UNLICENSED",
+  "keywords": [
+    "notes",
+    "gravity",
+    "search",
+    "automations"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.gravitynotes.app/privacy-policy#ai-apps"
+}
